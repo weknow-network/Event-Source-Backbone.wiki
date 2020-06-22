@@ -1,5 +1,3 @@
-# Event-Source-Backbone
-
 Event-Source-Backbone is a framework for working with Event-Source under .NET Core (3.x). 
 
 ## More resources on Event Source
