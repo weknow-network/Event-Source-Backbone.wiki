@@ -20,5 +20,5 @@ and remember the cursor of each consumer (or consumer-group).
 
 ## Release Notes:
 
-- v1.1.18
+- v1.1.18 (breaking changes)
   -  subscription should get handler instance rather a factory & metadata should be consume via: ConsumerMetadata.Context
