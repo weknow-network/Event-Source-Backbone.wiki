@@ -17,3 +17,8 @@ and remember the cursor of each consumer (or consumer-group).
 
 ## More Resources
 - [oskardudycz/EventSourcing.NetCore](https://github.com/oskardudycz/EventSourcing.NetCore?s=08)
+
+## Release Notes:
+
+- v1.1.18
+  -  subscription should get handler instance rather a factory & metadata should be consume via: ConsumerMetadata.Context
